@@ -1,0 +1,9 @@
+/vendor/
+/data.npt
+/keys/
+/.allowlist
+composer.lock
+/.phpunit.cache
+/coverage/
+/tests/tmp/
+

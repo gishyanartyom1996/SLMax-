@@ -1,0 +1,33 @@
+{
+    "name": "slmax/npt",
+    "description": "Production-grade append-only binary log with cryptographic verification",
+    "type": "project",
+    "require": {
+        "php": ">=8.4",
+        "ext-sodium": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Npt\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Npt\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.4"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test-coverage": "phpunit --coverage-html coverage"
+    }
+}
+
